@@ -14,20 +14,9 @@ python -m venv .venv
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-For a private model repo, put the token in `.streamlit/secrets.toml` (git-ignored):
-
-```toml
-HF_TOKEN = "hf_..."
-```
-
-To use a model folder on disk instead of the Hub, set `REGEST_MODEL_DIR` to that folder,
-or copy `model.safetensors` and the tokenizer files into `models/regest-sbert/`.
-
 ## Streamlit Community Cloud
 
 - Main file: `app.py`, Python version: 3.12 (Advanced settings)
-- Secrets: `HF_TOKEN = "hf_..."` (only needed if the Hub repo is private)
 - Memory: the model plus the spaCy model need roughly 3 GB at their peak, about the limit of
   Community Cloud. Searching by ID does not load spaCy; free-text search with the
   name/place check does.
