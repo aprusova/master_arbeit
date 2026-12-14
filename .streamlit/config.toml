@@ -1,0 +1,7 @@
+[server]
+# The file watcher walks every lazily imported transformers module, which floods the log
+# with "No module named 'torchvision'" tracebacks and slows the start. Not needed when deployed.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false

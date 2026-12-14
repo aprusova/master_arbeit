@@ -1,0 +1,23 @@
+# Runtime dependencies of app.py only (Python 3.12). Training-only packages are left out.
+# CPU-only PyTorch: the default Linux wheel pulls in several GB of CUDA libraries.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+
+streamlit==1.66.0
+numpy==2.3.0
+pandas==2.3.0
+scipy==1.16.3
+scikit-learn==1.7.2        # needed to unpickle tfidf.joblib / combiner.joblib
+joblib==1.5.2
+sentence-transformers==6.1.0
+transformers==5.19.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==1.33.0    # downloads the model from the Hub
+
+# Name/place check
+spacy==3.8.18
+preshed==3.0.10            # newer preshed breaks loading spaCy models
+cymem==2.0.11
+rapidfuzz==3.14.6
+de_core_news_lg @ https://github.com/explosion/spacy-models/releases/download/de_core_news_lg-3.8.0/de_core_news_lg-3.8.0-py3-none-any.whl

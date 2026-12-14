@@ -1,0 +1,55 @@
+{
+  "base_model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "text_fields": [
+    "summary"
+  ],
+  "features": [
+    "emb_cos",
+    "char_tfidf_cos",
+    "word_tfidf_cos"
+  ],
+  "val_before": {
+    "val_cosine_accuracy": 0.7466666666666667,
+    "val_cosine_accuracy_threshold": 0.6301778554916382,
+    "val_cosine_f1": 0.8429752066115703,
+    "val_cosine_f1_threshold": 0.5853001475334167,
+    "val_cosine_precision": 0.7611940298507462,
+    "val_cosine_recall": 0.9444444444444444,
+    "val_cosine_ap": 0.8047706306606084,
+    "val_cosine_mcc": 0.26551033051027584
+  },
+  "val_after": {
+    "val_cosine_accuracy": 0.8666666666666667,
+    "val_cosine_accuracy_threshold": 0.5420330762863159,
+    "val_cosine_f1": 0.9074074074074074,
+    "val_cosine_f1_threshold": 0.5420330762863159,
+    "val_cosine_precision": 0.9074074074074074,
+    "val_cosine_recall": 0.9074074074074074,
+    "val_cosine_ap": 0.9565167558237132,
+    "val_cosine_mcc": 0.6693121693121693
+  },
+  "combiner_coef": {
+    "emb_cos": 2.918,
+    "char_tfidf_cos": 0.441,
+    "word_tfidf_cos": 0.519
+  },
+  "threshold": 0.32,
+  "val_report": {
+    "threshold": 0.3764,
+    "accuracy": 0.8533,
+    "precision": 0.8772,
+    "recall": 0.9259,
+    "f1": 0.9009,
+    "roc_auc": 0.9004,
+    "avg_precision": 0.9603
+  },
+  "single_feature_thresholds": {
+    "emb_cos": 0.5604727864265442,
+    "char_tfidf_cos": 0.15858040750026703,
+    "word_tfidf_cos": 0.040251053869724274
+  },
+  "threshold_history": [
+    0.3763543471274232,
+    0.32
+  ]
+}

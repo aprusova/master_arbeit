@@ -1,0 +1,22 @@
+# Python / environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets (set them in the Community Cloud settings instead)
+.streamlit/secrets.toml
+
+# The model weights live on the Hugging Face Hub, never in this repo
+models/regest-sbert/model.safetensors
+*.safetensors
+*.bin
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

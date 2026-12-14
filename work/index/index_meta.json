@@ -1,0 +1,9 @@
+{
+  "rows": 16962,
+  "dim": 768,
+  "model": "/home/makin/Coding/masterarbeit/regest_new/models/regest-sbert",
+  "text_fields": [
+    "summary"
+  ],
+  "seconds": 76.6
+}
