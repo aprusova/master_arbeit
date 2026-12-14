@@ -50,7 +50,7 @@ MAX_SEQ_LENGTH = 256
 # Order: 1) models/regest-sbert/ if it contains model.safetensors, 2) the folder in the
 # environment variable REGEST_MODEL_DIR, 3) download MODEL_REPO from the Hub.
 # For a private repo, add HF_TOKEN to the Streamlit secrets (or as an environment variable).
-MODEL_REPO = "YOUR_HF_USERNAME/regest-sbert"
+MODEL_REPO = "annaprus/regest-sbert"
 MODEL_REVISION = "main"                 # better: the commit hash of the upload, so it never changes
 
 # ---------------------------------------------------------------- training
